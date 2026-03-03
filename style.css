@@ -1,0 +1,62 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: grey;
+    height: 70px;
+}
+
+h1{
+    font-size: 45px;
+    font-weight: 800;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.boxes{
+    width: 100px;
+    height: 100px;
+    border: 1px solid grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.action{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+input{
+    width: 40%;
+    padding: 10px;
+    outline: none;
+}
+
+button{
+  background-color: grey;
+  padding: 20px; 
+  cursor: pointer;  
+}
